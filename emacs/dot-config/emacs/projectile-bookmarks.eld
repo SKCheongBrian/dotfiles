@@ -1,0 +1,2 @@
+;;; -*- coding: utf-8-emacs -*-
+("~/projects/bskch-site/" "~/projects/latex-template/" "~/dotfiles/" "~/projects/brilor-scheme/" "~/Downloads/" "~/.password-store/" "~/projects/paper-lr-abstract-interpretation-ll/" "~/phd/")
